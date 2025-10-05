@@ -1,0 +1,932 @@
+﻿carbrand,carmodel,carorigin,carseats,cartype,mfdate,carvintage,carcondition,fuel,mileage_km,gearbox,price,region_name,weight,payload,sell_urgency
+Mercedes Benz,S,Đức,5,Sedan,2007,18,Đã sử dụng,Xăng,12345,Tự động,586000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GLC,Việt Nam,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,23000,Tự động,1299000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,SUV,Việt Nam,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,86000,Tự động,450000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Herio,Việt Nam,5,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,450000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Santa,Việt Nam,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,36000,Tự động,819000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,87000,Tự động,968000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Đang cập nhật,2025,0,Mới,Dầu,0,Tự động,1306000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,38000,Tự động,535000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,GLE,Nước khác,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,60000,Tự động,1139000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Daewoo,Matiz,Việt Nam,5,Đang cập nhật,2004,21,Đã sử dụng,Xăng,190000,Số sàn,77000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2009,16,Đã sử dụng,Xăng,200000,Số sàn,220000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Territory,Việt Nam,5,SUV / Cross over,2025,0,Đã sử dụng,Xăng,105,Tự động,860000000,Huyện Lâm Hà,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,72000,Tự động,429000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,86700,Tự động,355000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Thái Lan,5,Sedan,2023,2,Đã sử dụng,Xăng,19340,Tự động,975000000,Thành Phố Bảo Lộc,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,SUV / Cross over,2021,4,Đã sử dụng,Dầu,22000,Tự động,949000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Sedan,2010,15,Đã sử dụng,Xăng,11000,Số sàn,185000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2021,4,Đã sử dụng,Xăng,50000,Tự động,495000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+MG,MGZS,Thái Lan,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,14000,Tự động,495000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,2,Sedan,2021,4,Đã sử dụng,Xăng,48000,Tự động,448000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,50000,Tự động,370000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,2,Nước khác,7,SUV / Cross over,2018,7,Đã sử dụng,Xăng,27000,Tự động,650000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,S,Đang cập nhật,5,Sedan,2014,11,Đã sử dụng,Xăng,56999,Tự động,1120000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,38000,Tự động,375000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Attrage,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,72686,Số sàn,245000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Zace,Việt Nam,8,SUV / Cross over,2003,22,Đã sử dụng,Xăng,176523,Số sàn,138000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,38000,Tự động,590000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2023,2,Đã sử dụng,Dầu,36000,Tự động,630000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,32000,Tự động,789000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2009,16,Đã sử dụng,Xăng,146000,Số sàn,251000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Daewoo,Matiz,Hàn Quốc,5,Hatchback,2007,18,Đã sử dụng,Xăng,123456,Số sàn,69000000,Cần Thơ,> 1 tấn,> 2 tấn,Bình thường
+Isuzu,Hi,Đang cập nhật,8,Pick-up (bán tải),2004,21,Đã sử dụng,Dầu,96000,Tự động,118000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Nước khác,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,88000,Tự động,685000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Daewoo,Matiz,Việt Nam,5,Hatchback,1998,27,Đã sử dụng,Xăng,158946,Số sàn,28000000,Huyện Châu Thành,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,37000,Tự động,779000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,SUV / Cross over,2020,5,Đã sử dụng,Xăng,43000,Đang cập nhật,672000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Nissan,Kicks,Thái Lan,5,SUV / Cross over,2023,2,Đã sử dụng,Động cơ khác,29000,Tự động,585000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Honda,HR,Thái Lan,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,751,Tự động,670000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Đang cập nhật,85000,Số sàn,275000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,83000,Tự động,275000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,E,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,38000,Tự động,1339000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF7,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Điện,30000,Tự động,768000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Nước khác,7,SUV / Cross over,2022,3,Đã sử dụng,Dầu,58000,Tự động,1235000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Daihatsu,Citivan,Việt Nam,5,Đang cập nhật,2004,21,Đã sử dụng,Xăng,494946,Số sàn,39500000,Huyện Krông Pắc,> 1 tấn,> 2 tấn,Bình thường
+Kia,Morning,Đang cập nhật,5,Đang cập nhật,2012,13,Đã sử dụng,Xăng,0,Số sàn,130000000,Phường Thành Phước,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF7,Việt Nam,5,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,717040000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Land,Việt Nam,8,Đang cập nhật,2024,1,Đã sử dụng,Xăng,210000,Số sàn,320000000,Thành Phố Bến Tre,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,SUV / Cross over,2020,5,Đã sử dụng,Dầu,85998,Tự động,855000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Nhật Bản,5,Sedan,2016,9,Đã sử dụng,Xăng,115000,Tự động,355000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2023,2,Đã sử dụng,Xăng,18000,Tự động,489000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,SUV / Cross over,2020,5,Đã sử dụng,Động cơ khác,63000,Tự động,738000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,CD5,Đang cập nhật,5,Hatchback,2002,23,Đã sử dụng,Xăng,100000,Số sàn,35000000,Vũng Tàu,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Carnival,Đang cập nhật,7,Minivan (MPV),2023,2,Đã sử dụng,Dầu,18000,Tự động,1295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,30000,Tự động,606000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Việt Nam,7,Đang cập nhật,2022,3,Đã sử dụng,Xăng,22500,Tự động,486000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+MG,MG5,Thái Lan,5,Sedan,2024,1,Mới,Xăng,0,Đang cập nhật,248000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2016,9,Đã sử dụng,Xăng,89000,Tự động,245000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Sunny,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,90000,Tự động,245000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,BT,Nước khác,5,Pick-up (bán tải),2019,6,Đã sử dụng,Xăng,78000,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Captiva,Đang cập nhật,7,SUV / Cross over,2007,18,Đã sử dụng,Xăng,138000,Tự động,162000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Daewoo,Magnus,Hàn Quốc,5,Sedan,2006,19,Đã sử dụng,Xăng,79000,Tự động,58000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,X5,Đức,8,SUV / Cross over,2007,18,Đã sử dụng,Xăng,206000,Tự động,195000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Ấn Độ,5,Đang cập nhật,2015,10,Đã sử dụng,Xăng,50000,Tự động,248000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GLK,Đang cập nhật,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,100000,Tự động,335000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2025,0,Mới,Dầu,0,Tự động,576000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Outlander,Việt Nam,7,Đang cập nhật,2024,1,Mới,Xăng,0,Tự động,716000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+MG,MG5,Đang cập nhật,5,Sedan,2023,2,Đã sử dụng,Xăng,70000,Số sàn,305000000,Thành Phố Thái Nguyên,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,Swift,Nhật Bản,5,Hatchback,2025,0,Mới,Xăng,0,Tự động,569000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sonet,Việt Nam,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,604000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Việt Nam,5,Hatchback,2022,3,Mới,Xăng,0,Số sàn,230000000,Thành Phố Hải Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Attrage,Thái Lan,5,Sedan,2021,4,Đã sử dụng,Xăng,80000,Đang cập nhật,299000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Cruze,Đang cập nhật,5,Sedan,2013,12,Đã sử dụng,Xăng,75000,Tự động,225000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Nhật Bản,8,Minivan (MPV),2006,19,Đã sử dụng,Xăng,4296,Số sàn,152000000,Thành Phố Đồng Xoài,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Đang cập nhật,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,29000,Đang cập nhật,995000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,CR,Đài Loan,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,21000,Tự động,230000000,Thành Phố Hải Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Transit,Việt Nam,5,Van,2015,10,Đã sử dụng,Dầu,100000,Số sàn,415000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2023,2,Đã sử dụng,Xăng,32000,Tự động,458000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Đang cập nhật,2022,3,Đã sử dụng,Xăng,60000,Tự động,499000000,Thành Phố Pleiku,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Tiida,Nhật Bản,5,Hatchback,2006,19,Đã sử dụng,Xăng,113000,Tự động,135000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Azera,Đang cập nhật,5,Đang cập nhật,2006,19,Đã sử dụng,Xăng,105000,Tự động,152000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Sienna,Đang cập nhật,5,Đang cập nhật,2015,10,Đã sử dụng,Xăng,1,Tự động,1180000000,Thành Phố Mỹ Tho,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,SUV / Cross over,2021,4,Đã sử dụng,Dầu,22000,Tự động,949000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Audi,sedan,Đức,5,Đang cập nhật,2013,12,Mới,Xăng,0,Tự động,385000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Nước khác,8,Đang cập nhật,2025,0,Mới,Xăng,0,Tự động,795000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,48500,Tự động,425000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,K5,Đang cập nhật,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,9000,Tự động,765000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,72000,Tự động,599000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Creta,Nước khác,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,47000,Tự động,529000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Ấn Độ,5,Hatchback,2016,9,Đã sử dụng,Xăng,113000,Số sàn,179000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Đang cập nhật,7,SUV / Cross over,2020,5,Đã sử dụng,Xăng,50000,Tự động,789000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Veloz,Đang cập nhật,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,18000,Tự động,595000000,Cần Thơ,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Stargazer,Nước khác,7,Đang cập nhật,2022,3,Đã sử dụng,Xăng,67000,Tự động,425000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,84000,Số sàn,325000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Cruze,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,45000,Tự động,308000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,80000,Số sàn,295000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2010,15,Đã sử dụng,Xăng,150000,Tự động,279000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Nhật Bản,7,SUV / Cross over,2016,9,Đã sử dụng,Dầu,120000,Số sàn,325000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Carnival,Đang cập nhật,8,Đang cập nhật,2025,0,Mới,Xăng,0,Tự động,1279000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Việt Nam,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,3600,Tự động,1010000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Việt Nam,8,SUV / Cross over,2007,18,Đã sử dụng,Xăng,147998,Số sàn,210000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Attrage,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,1,Tự động,345000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,22000,Tự động,508000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,1,Tự động,600000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Jolie,Việt Nam,8,SUV / Cross over,2005,20,Đã sử dụng,Xăng,256800,Số sàn,49000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,45000,Tự động,548000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Geely,EX5,Trung Quốc,5,SUV / Cross over,2025,0,Đã sử dụng,Điện,0,Tự động,839000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2020,5,Đã sử dụng,Xăng,46000,Đang cập nhật,475000000,Đà Nẵng,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Nước khác,7,SUV / Cross over,2018,7,Đã sử dụng,Xăng,48000,Tự động,712000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Sienna,Mỹ,7,Van,2013,12,Đã sử dụng,Xăng,58000,Tự động,1120000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Thái Lan,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,54000,Tự động,599000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Honda,CR,Đang cập nhật,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,120000,Tự động,459000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+MG,MG5,Đang cập nhật,5,Sedan,2023,2,Đã sử dụng,Xăng,1,Số sàn,438000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Elantra,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,23000,Tự động,475000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Santa,Hàn Quốc,7,SUV / Cross over,2009,16,Đã sử dụng,Dầu,80000,Tự động,375000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,86000,Tự động,425000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla Cross,Thái Lan,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,750000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Zinger,Việt Nam,8,SUV / Cross over,2008,17,Đã sử dụng,Xăng,34567,Số sàn,140000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,1,Tự động,386000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Cruze,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,150000,Tự động,278000000,Vũng Tàu,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,1,Tự động,386000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Hàn Quốc,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,92000,Tự động,560000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2020,5,Đã sử dụng,Dầu,58000,Tự động,715000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Hàn Quốc,9,Minivan (MPV),2010,15,Đã sử dụng,Dầu,10999,Số sàn,350000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2023,2,Đã sử dụng,Dầu,24000,Tự động,648000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+MG,ZS,Thái Lan,5,Đang cập nhật,2020,5,Đã sử dụng,Xăng,60000,Tự động,390000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sedona,Việt Nam,7,Pick-up (bán tải),2016,9,Đã sử dụng,Xăng,160000,Tự động,450000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Avante,Việt Nam,5,Sedan,2014,11,Đã sử dụng,Xăng,125000,Số sàn,225000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,90000,Tự động,260000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,5,Đức,4,Sedan,2011,14,Đã sử dụng,Xăng,178000,Đang cập nhật,425000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,82000,Tự động,699000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,Đang cập nhật,2009,16,Đã sử dụng,Xăng,196000,Tự động,295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Raptor,Thái Lan,5,Pick-up (bán tải),2020,5,Đã sử dụng,Dầu,90,Tự động,625000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,30000,Tự động,455000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Custin,Việt Nam,7,Van,2023,2,Đã sử dụng,Xăng,5000,Tự động,860000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Việt Nam,7,SUV / Cross over,2021,4,Đã sử dụng,Dầu,107000,Tự động,829000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,C,Việt Nam,5,Sedan,2013,12,Đã sử dụng,Xăng,120000,Tự động,385000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Thái Lan,5,Sedan,2022,3,Đã sử dụng,Xăng,38000,Tự động,1152000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,C,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,65000,Tự động,850000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,Sedan,2023,2,Đã sử dụng,Xăng,12000,Đang cập nhật,690000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,6,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,96000,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Raize,Nước khác,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,510000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Peugeot,3008,Việt Nam,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,40000,Tự động,725000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,120000,Tự động,675000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Nissan,Grand,Đức,7,Minivan (MPV),2011,14,Đã sử dụng,Xăng,100000,Tự động,150000000,Thành Phố Sa Đéc,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,115000,Tự động,495000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2020,5,Đã sử dụng,Dầu,49000,Tự động,680000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Samsung,QM5,Hàn Quốc,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,77000,Tự động,299000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,C,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,42000,Tự động,1059000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Mondeo,Mỹ,5,Sedan,2003,22,Đã sử dụng,Xăng,200000,Tự động,85000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Outlander,Việt Nam,7,SUV / Cross over,2021,4,Đã sử dụng,Xăng,39000,Đang cập nhật,695000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,C,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,1,Tự động,655000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Việt Nam,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,100000,Tự động,495000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Raize,Nước khác,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,10000,Tự động,490000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,5,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,287000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Hatchback,2019,6,Đã sử dụng,Xăng,20000,Tự động,328000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,SUV,Việt Nam,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,160000,Tự động,240000000,Quảng Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Aveo,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,180000,Số sàn,180000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Creta,Nước khác,2,SUV / Cross over,2022,3,Đã sử dụng,Xăng,45000,Tự động,555000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2012,13,Đã sử dụng,Dầu,191000,Số sàn,418000000,Huyện Sông Hinh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2021,4,Đã sử dụng,Xăng,75000,Tự động,498000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,94500,Tự động,595000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Hàn Quốc,4,Minivan (MPV),2014,11,Đã sử dụng,Dầu,95000,Tự động,295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF8,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,955000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Cerato,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,110000,Tự động,399000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,5,Đang cập nhật,2023,2,Đã sử dụng,Xăng,63000,Tự động,568000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Hilux,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,72000,Tự động,618000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Đang cập nhật,5,Đang cập nhật,2015,10,Đã sử dụng,Dầu,100000,Đang cập nhật,389000000,Thành Phố Pleiku,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,147000,Tự động,298258889,Huyện Krông Năng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Việt Nam,7,Đang cập nhật,2014,11,Đã sử dụng,Xăng,120000,Tự động,425000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Navara,Thái Lan,5,Pick-up (bán tải),2016,9,Đã sử dụng,Dầu,120000,Số sàn,360000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Audi,A5,Đức,4,Coupe (2 cửa),2009,16,Đã sử dụng,Xăng,72000,Tự động,379000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,507000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Đang cập nhật,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,79000,Số sàn,295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2016,9,Đã sử dụng,Xăng,107000,Số sàn,168000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,City,Đang cập nhật,5,Sedan,2025,0,Đã sử dụng,Xăng,0,Tự động,569000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2022,3,Đã sử dụng,Xăng,42800,Tự động,555000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Đang cập nhật,2024,1,Mới,Xăng,0,Tự động,151000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,10000,Tự động,370000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Đang cập nhật,5,Đang cập nhật,2023,2,Đã sử dụng,Xăng,1,Tự động,520000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,2,Minivan (MPV),2023,2,Đã sử dụng,Xăng,32000,Tự động,572000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2018,7,Mới,Dầu,0,Tự động,555000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Hiace,Nhật Bản,7,Van,2002,23,Mới,Xăng,0,Số sàn,30000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Fiesta,Việt Nam,5,Hatchback,2014,11,Đã sử dụng,Xăng,70000,Tự động,259000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Lexus,RX,Nhật Bản,8,SUV / Cross over,2008,17,Đã sử dụng,Xăng,107000,Tự động,455000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Elantra,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,810000,Đang cập nhật,475000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Việt Nam,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,150000,Tự động,395000000,Thành Phố Đồng Xoài,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Veloz,Việt Nam,7,Minivan (MPV),2023,2,Đã sử dụng,Xăng,12000,Tự động,590000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,45000,Đang cập nhật,409000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Hàn Quốc,6,Minivan (MPV),2008,17,Đã sử dụng,Dầu,11999,Số sàn,245000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,100000,Tự động,400000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,City,Việt Nam,5,Sedan,2024,1,Đã sử dụng,Xăng,9000,Tự động,500000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF6,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,709000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,108265,Tự động,325000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2018,7,Đã sử dụng,Dầu,120000,Tự động,475000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,6,Việt Nam,5,Sedan,2023,2,Đã sử dụng,Xăng,34000,Đang cập nhật,740000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,E,Việt Nam,5,Sedan,2010,15,Đã sử dụng,Xăng,150000,Tự động,268000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2024,1,Đã sử dụng,Điện,7000,Tự động,460000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Cruze,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,100,Số sàn,238000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2018,7,Đã sử dụng,Xăng,156000,Đang cập nhật,410000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Santa,Việt Nam,7,SUV / Cross over,2017,8,Mới,Xăng,0,Tự động,620000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Isuzu,Hi,Việt Nam,7,SUV / Cross over,2007,18,Đã sử dụng,Dầu,110000,Số sàn,155000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sonet,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,15000,Tự động,479000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Focus,Việt Nam,5,Sedan,2018,7,Mới,Xăng,0,Tự động,355000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Nước khác,7,SUV / Cross over,2018,7,Đã sử dụng,Dầu,49000,Đang cập nhật,698000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Chevrolet,Cruze,Đang cập nhật,5,Sedan,2011,14,Đã sử dụng,Xăng,110000,Số sàn,165000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF5,Việt Nam,5,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,130000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,4,SUV / Cross over,2024,1,Đã sử dụng,Điện,11000,Tự động,238000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,65000,Tự động,555000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Việt Nam,7,SUV / Cross over,2011,14,Mới,Xăng,0,Tự động,310000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Hatchback,2018,7,Đã sử dụng,Xăng,61000,Số sàn,229000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,5,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,300000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,65000,Tự động,350000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Fiesta,Đang cập nhật,5,Đang cập nhật,2016,9,Đã sử dụng,Xăng,72000,Tự động,245000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,3,Đức,5,Sedan,2011,14,Đã sử dụng,Xăng,163000,Tự động,255000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Outlander,Việt Nam,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,4000,Tự động,795000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,80000,Tự động,378000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,3,Đức,5,Sedan,2009,16,Đã sử dụng,Xăng,130000,Tự động,215000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Accord,Thái Lan,5,Sedan,2019,6,Đã sử dụng,Xăng,56000,Tự động,695000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Carens,Đang cập nhật,7,SUV / Cross over,2022,3,Đã sử dụng,Dầu,60000,Tự động,600000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Việt Nam,5,Sedan,2014,11,Đã sử dụng,Xăng,78000,Tự động,430000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,287040000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,4,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,287040000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Thái Lan,5,Sedan,2022,3,Đã sử dụng,Xăng,47000,Tự động,1130000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Đang cập nhật,5,SUV / Cross over,2020,5,Đã sử dụng,Dầu,100000,Tự động,828000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Việt Nam,5,Sedan,2023,2,Đã sử dụng,Xăng,30000,Tự động,580000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Attrage,Thái Lan,5,Sedan,2023,2,Đã sử dụng,Xăng,39000,Số sàn,320000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Thái Lan,5,Sedan,2022,3,Đã sử dụng,Xăng,70000,Tự động,1130000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Việt Nam,5,Hatchback,2020,5,Đã sử dụng,Xăng,38000,Tự động,307000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,29000,Tự động,385000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,51000,Đang cập nhật,615000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Nissan,X,Việt Nam,5,SUV / Cross over,2017,8,Đã sử dụng,Xăng,110000,Tự động,480000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Việt Nam,7,Đang cập nhật,2021,4,Đã sử dụng,Dầu,52000,Tự động,899000000,Huyện Châu Thành,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,100000,Tự động,298000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,105000,Tự động,450000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,6,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,95000,Đang cập nhật,419000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Seltos,Việt Nam,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,4000,Tự động,735000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,675000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2022,3,Mới,Dầu,0,Tự động,565000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Việt Nam,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,153831,Tự động,479000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Nước khác,7,SUV / Cross over,2017,8,Đã sử dụng,Dầu,120000,Số sàn,608000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Lynk&Co,06,Trung Quốc,5,Đang cập nhật,2025,0,Đã sử dụng,Xăng,0,Tự động,679000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+BMW,1,Đức,5,Hatchback,2013,12,Đã sử dụng,Xăng,125000,Tự động,325000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,X,Việt Nam,7,SUV / Cross over,2016,9,Đã sử dụng,Xăng,128000,Tự động,425000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Hiace,Đang cập nhật,5,Đang cập nhật,2007,18,Đã sử dụng,Dầu,190000,Số sàn,148000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CRV,Nhật Bản,8,SUV / Cross over,2008,17,Đã sử dụng,Xăng,90000,Tự động,330000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,72000,Tự động,428000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sorento,Việt Nam,7,Đang cập nhật,2017,8,Đã sử dụng,Xăng,98000,Tự động,438000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Civic,Việt Nam,5,Sedan,2014,11,Đã sử dụng,Xăng,78000,Tự động,355000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Thái Lan,7,SUV / Cross over,2016,9,Đã sử dụng,Xăng,50000,Số sàn,395000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,Ciaz,Thái Lan,5,Sedan,2019,6,Đã sử dụng,Xăng,57000,Tự động,335000000,Huế,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Sienna,Mỹ,8,SUV / Cross over,2008,17,Đã sử dụng,Xăng,153890,Tự động,288000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,163000,Số sàn,399000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Lux,Đang cập nhật,7,SUV / Cross over,2019,6,Đã sử dụng,Xăng,100000,Tự động,620000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Honda,HR,Thái Lan,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,15,Đang cập nhật,695000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Santa,Việt Nam,7,SUV / Cross over,2015,10,Đã sử dụng,Đang cập nhật,61000,Tự động,585000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Việt Nam,5,Đang cập nhật,2023,2,Đã sử dụng,Xăng,29000,Số sàn,269000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Đài Loan,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,140000,Tự động,275000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Ấn Độ,5,Đang cập nhật,2016,9,Đã sử dụng,Xăng,35,Tự động,268000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Đang cập nhật,5,Hatchback,2019,6,Đã sử dụng,Xăng,80000,Tự động,270000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Peugeot,3008,Việt Nam,5,SUV / Cross over,2020,5,Đã sử dụng,Xăng,105000,Tự động,580000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,HR,Thái Lan,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,56000,Tự động,528000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,SUV / Cross over,2024,1,Mới,Xăng,0,Số sàn,525000000,Đà Nẵng,> 1 tấn,> 2 tấn,Bình thường
+Suzuki,Wagon,Nhật Bản,5,Đang cập nhật,2004,21,Đã sử dụng,Xăng,100000,Số sàn,120000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Việt Nam,5,Hatchback,1994,31,Đã sử dụng,Xăng,100000,Số sàn,50000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,SUV / Cross over,2016,9,Đã sử dụng,Xăng,86000,Số sàn,279000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+MG,MGZS,Thái Lan,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,30000,Tự động,440000000,Thành Phố Vĩnh Long,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,42000,Tự động,358000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,37000,Tự động,779000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Hatchback,2020,5,Đã sử dụng,Xăng,24000,Tự động,325000000,Thành Phố Long Xuyên,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Transit,Việt Nam,9,Van,2015,10,Đã sử dụng,Dầu,176000,Số sàn,348000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Nhật Bản,5,Sedan,1987,38,Đã sử dụng,Xăng,295000,Số sàn,52000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF9,Việt Nam,6,SUV / Cross over,2024,1,Đã sử dụng,Điện,4000,Tự động,1350000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,39000,Số sàn,339000000,Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Việt Nam,5,Sedan,2009,16,Đã sử dụng,Xăng,155000,Tự động,245000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Thaco,Town,Việt Nam,5,Đang cập nhật,2016,9,Đã sử dụng,Dầu,260000,Số sàn,1120000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Transit,Việt Nam,16,Đang cập nhật,2024,1,Đã sử dụng,Dầu,22000,Số sàn,729000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Carens,Việt Nam,7,Minivan (MPV),2011,14,Đã sử dụng,Xăng,96000,Tự động,259000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,City,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,52000,Tự động,365000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Audi,A6,Đức,5,Đang cập nhật,2015,10,Đã sử dụng,Xăng,65000,Tự động,589000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2019,6,Đã sử dụng,Xăng,85000,Số sàn,419000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,172000,Số sàn,220000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Lux,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,69000,Tự động,538000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Starex,Hàn Quốc,6,Van,2011,14,Đã sử dụng,Xăng,130000,Số sàn,268000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Yaris,Nhật Bản,5,Sedan,2007,18,Mới,Xăng,0,Tự động,220000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Đang cập nhật,5,SUV / Cross over,2010,15,Đã sử dụng,Xăng,100000,Tự động,285000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Thái Lan,5,SUV / Cross over,2022,3,Mới,Xăng,0,Tự động,636000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Việt Nam,7,SUV / Cross over,2021,4,Mới,Xăng,0,Tự động,799000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Honda,CR,Thái Lan,7,SUV / Cross over,2020,5,Mới,Xăng,0,Tự động,826000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Peugeot,5008,Việt Nam,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,35000,Tự động,899000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,6,Việt Nam,5,Sedan,2022,3,Mới,Xăng,0,Tự động,679000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,K3,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,46000,Tự động,509000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF3,Việt Nam,4,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,299000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Cerato,Việt Nam,5,Sedan,2018,7,Mới,Xăng,0,Tự động,399000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Đang cập nhật,2025,0,Mới,Xăng,0,Tự động,707000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,48000,Tự động,589000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Mỹ,4,Pick-up (bán tải),2005,20,Đã sử dụng,Dầu,200000,Số sàn,133000000,Huyện Krông Búk,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,K3,Đang cập nhật,2,Sedan,2022,3,Đã sử dụng,Xăng,50000,Tự động,550000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,C,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,60000,Tự động,1099000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,67000,Tự động,395000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,85009,Tự động,735000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2020,5,Đã sử dụng,Xăng,56000,Tự động,519000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Việt Nam,5,SUV / Cross over,2022,3,Mới,Xăng,0,Tự động,845000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Hatchback,2022,3,Đã sử dụng,Xăng,24000,Tự động,615000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Việt Nam,7,SUV / Cross over,2020,5,Đã sử dụng,Xăng,20000,Tự động,700000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,80000,Tự động,310000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Limo,Việt Nam,7,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,75000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Việt Nam,7,SUV / Cross over,2020,5,Đã sử dụng,Dầu,65000,Tự động,912000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,91000,Tự động,445000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Peugeot,408,Nước khác,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,20700,Tự động,1029000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Hatchback,2018,7,Đã sử dụng,Xăng,90000,Tự động,430000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Jolie,Nhật Bản,7,SUV / Cross over,2003,22,Đã sử dụng,Xăng,150,Số sàn,42000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Brio,Đang cập nhật,5,Hatchback,2019,6,Đã sử dụng,Xăng,150000,Tự động,295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sonet,Việt Nam,5,SUV / Cross over,2024,1,Mới,Xăng,0,Tự động,564000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Đang cập nhật,9,SUV / Cross over,2022,3,Đã sử dụng,Xăng,123456,Tự động,959000000,Hải Phòng,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,5,SUV / Cross over,2020,5,Đã sử dụng,Xăng,26000,Tự động,456000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Elantra,Đang cập nhật,5,Sedan,2016,9,Đã sử dụng,Xăng,90000,Tự động,310000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sonet,Việt Nam,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,42000,Số sàn,426000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Đang cập nhật,7,SUV / Cross over,2020,5,Đã sử dụng,Xăng,12345,Đang cập nhật,505000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,2,Việt Nam,5,Hatchback,2024,1,Đã sử dụng,Xăng,25000,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Avanza,Nước khác,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,39999,Tự động,479000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Đang cập nhật,7,SUV / Cross over,2021,4,Đã sử dụng,Xăng,60000,Tự động,460000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Sienna,Mỹ,7,SUV / Cross over,2013,12,Đã sử dụng,Xăng,83000,Tự động,1180000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Yaris,Đang cập nhật,5,Sedan,2009,16,Đã sử dụng,Xăng,120000,Tự động,245000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,1256,Tự động,400000000,Huế,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,115477,Số sàn,830000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,90000,Tự động,370000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,92000,Tự động,315000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Civic,Đang cập nhật,2,Sedan,2022,3,Đã sử dụng,Xăng,1,Tự động,790000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Huyện Đức Hòa,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Wigo,Nước khác,5,Hatchback,2019,6,Đã sử dụng,Xăng,59000,Tự động,279000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Yaris,Nước khác,5,Đang cập nhật,2025,0,Mới,Xăng,0,Tự động,615000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Carnival,Đang cập nhật,8,Van,2023,2,Đã sử dụng,Dầu,14000,Tự động,1240000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,119000,Tự động,365000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Escape,Đang cập nhật,5,SUV / Cross over,2012,13,Đã sử dụng,Xăng,125000,Tự động,323000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Daewoo,Lanos,Đang cập nhật,5,Mui trần,2001,24,Đã sử dụng,Xăng,99999,Số sàn,15000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Nhật Bản,5,Đang cập nhật,1990,35,Đã sử dụng,Xăng,300000,Số sàn,32000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Mỹ,7,SUV / Cross over,2008,17,Đã sử dụng,Dầu,159638,Tự động,239000000,Huyện Hòa Thành,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Đang cập nhật,5,Sedan,2010,15,Đã sử dụng,Xăng,140000,Tự động,279000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+GAC,M6,Ấn Độ,7,Minivan (MPV),2024,1,Mới,Xăng,0,Tự động,699000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Fadil,Đang cập nhật,5,Hatchback,2021,4,Đã sử dụng,Xăng,13000,Tự động,319000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Ấn Độ,5,Hatchback,2016,9,Đã sử dụng,Xăng,115000,Số sàn,168000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Focus,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,80000,Tự động,435000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Đang cập nhật,5,Sedan,2009,16,Đã sử dụng,Xăng,123456,Tự động,285000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Nhật Bản,5,Sedan,1993,32,Đã sử dụng,Xăng,99999,Đang cập nhật,105000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,480000,Tự động,615000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,GLC,Đang cập nhật,5,SUV / Cross over,2017,8,Đã sử dụng,Xăng,123456,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Đang cập nhật,5,Sedan,2014,11,Đã sử dụng,Xăng,120000,Tự động,475000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2008,17,Đã sử dụng,Xăng,96000,Số sàn,139999000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2010,15,Đã sử dụng,Xăng,120000,Tự động,229000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sedona,Đang cập nhật,5,Đang cập nhật,2018,7,Đã sử dụng,Dầu,120000,Tự động,675000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,Sedan,2025,0,Mới,Điện,0,Tự động,495000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,78000,Số sàn,289000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2008,17,Đã sử dụng,Xăng,100000,Tự động,255000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Universe,Hàn Quốc,5,Đang cập nhật,2009,16,Đã sử dụng,Dầu,506699,Số sàn,965000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Raize,Nước khác,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,38000,Tự động,459000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Peugeot,3008,Đang cập nhật,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,80000,Tự động,366000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,S,Nước khác,5,Sedan,2016,9,Đã sử dụng,Xăng,80000,Tự động,1295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Đức,5,Sedan,2003,22,Đã sử dụng,Xăng,100000,Số sàn,78000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+MG,HS,Thái Lan,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,18000,Tự động,579000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Việt Nam,5,SUV / Cross over,2017,8,Đã sử dụng,Xăng,74000,Tự động,515000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sorento,Việt Nam,7,SUV / Cross over,2017,8,Đã sử dụng,Xăng,90000,Tự động,515000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Fiesta,Đang cập nhật,5,Hatchback,2017,8,Đã sử dụng,Xăng,74600,Tự động,260000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,HR,Nước khác,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,26800,Tự động,780000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2016,9,Đã sử dụng,Dầu,106000,Tự động,445000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xforce,Nước khác,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,610000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Yaris,Nước khác,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,32400,Tự động,635000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Suzuki,Jimny,Đang cập nhật,4,SUV / Cross over,2023,2,Đã sử dụng,Xăng,5500,Tự động,679000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sedona,Đang cập nhật,7,Minivan (MPV),2019,6,Đã sử dụng,Xăng,62000,Tự động,685000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Lynk&Co,06,Trung Quốc,5,SUV / Cross over,2025,0,Đã sử dụng,Xăng,0,Tự động,679000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Daewoo,sedan,Việt Nam,5,Sedan,2011,14,Đã sử dụng,Xăng,145000,Số sàn,115000000,Đà Nẵng,> 1 tấn,> 2 tấn,Bình thường
+Honda,Civic,Nước khác,5,Sedan,2022,3,Đã sử dụng,Xăng,43000,Tự động,750000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Đang cập nhật,5,Sedan,2022,3,Đã sử dụng,Xăng,25000,Tự động,599000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,78000,Tự động,559000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Nhật Bản,7,SUV / Cross over,1993,32,Đã sử dụng,Xăng,30000,Số sàn,110000000,Thành Phố Pleiku,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Lux,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,25000,Tự động,595000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Việt Nam,7,SUV / Cross over,2016,9,Đã sử dụng,Xăng,100000,Tự động,420000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Nước khác,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,45000,Tự động,880000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Veloz,Đang cập nhật,5,Đang cập nhật,2025,0,Đã sử dụng,Xăng,2100,Tự động,609000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,SUV / Cross over,2022,3,Đã sử dụng,Dầu,15890,Tự động,1133000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF8,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Điện,55000,Tự động,750000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Đang cập nhật,5,Sedan,2022,3,Đã sử dụng,Xăng,80000,Tự động,430000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,HR,Nước khác,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,13900,Tự động,675000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Venza,Mỹ,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,90000,Tự động,385000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,90000,Tự động,630000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Rush,Nước khác,7,Minivan (MPV),2018,7,Đã sử dụng,Xăng,81000,Tự động,395000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,70000,Tự động,639000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2025,0,Đã sử dụng,Điện,0,Tự động,507840000,Thành Phố Rạch Giá,> 1 tấn,> 2 tấn,Bình thường
+Honda,CR,Nước khác,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,4950,Đang cập nhật,1050000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,Đang cập nhật,2019,6,Đã sử dụng,Dầu,87000,Tự động,875000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ssangyong,Rexton,Hàn Quốc,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,120000,Tự động,148000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sonet,Đang cập nhật,5,SUV / Cross over,2023,2,Mới,Xăng,0,Tự động,550000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,7000,Tự động,635000000,Hcm,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Thái Lan,7,SUV / Cross over,2014,11,Đã sử dụng,Xăng,147479,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,57000,Tự động,835000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Audi,Q7,Đang cập nhật,7,SUV / Cross over,2011,14,Mới,Xăng,0,Tự động,455000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,95000,Số sàn,285000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,130000,Số sàn,625000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sonet,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,23000,Tự động,540000000,Thành Phố Đà Lạt,> 1 tấn,> 2 tấn,Bình thường
+MG,MG5,Trung Quốc,5,Sedan,2025,0,Mới,Xăng,0,Số sàn,399000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,1,Tự động,628000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VFe34,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Điện,10000,Tự động,480000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,cao,Đang cập nhật,7,Minivan (MPV),2018,7,Đã sử dụng,Xăng,111,Số sàn,319000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,1,Tự động,628000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,4,Pick-up (bán tải),2018,7,Mới,Dầu,0,Tự động,559000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,75000,Tự động,455000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Stargazer,Nước khác,5,Đang cập nhật,2022,3,Đã sử dụng,Xăng,62000,Đang cập nhật,445000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Daewoo,Lanos,Hàn Quốc,5,Đang cập nhật,2003,22,Đã sử dụng,Xăng,200000,Số sàn,34000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Đang cập nhật,5,Hatchback,2018,7,Đã sử dụng,Xăng,1,Tự động,249000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Focus,Đang cập nhật,5,Sedan,2013,12,Đã sử dụng,Xăng,26000,Tự động,298000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+MG,G50,Thái Lan,7,Minivan (MPV),2025,0,Mới,Xăng,0,Số sàn,530000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Kia,Carnival,Việt Nam,7,Minivan (MPV),2021,4,Đã sử dụng,Dầu,49000,Tự động,1168000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Subaru,Forester,Thái Lan,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,42000,Tự động,775000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Verna,Hàn Quốc,5,Sedan,2007,18,Đã sử dụng,Xăng,288000,Số sàn,95000000,Huyện Buôn Đôn,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Sunny,Đang cập nhật,5,Đang cập nhật,2019,6,Đã sử dụng,Xăng,70000,Tự động,349900000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2019,6,Đã sử dụng,Dầu,62000,Tự động,665000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Wigo,Đang cập nhật,5,Hatchback,2021,4,Đã sử dụng,Xăng,44557,Tự động,355000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2017,8,Đã sử dụng,Dầu,90000,Tự động,439000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,BT,Thái Lan,5,Pick-up (bán tải),2014,11,Đã sử dụng,Dầu,16000,Tự động,310000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,11000,Tự động,718000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,GLC,Đang cập nhật,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,68000,Tự động,1039000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Spark,Đang cập nhật,5,Hatchback,2009,16,Đã sử dụng,Xăng,11111,Số sàn,50000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Daewoo,Matiz,Hàn Quốc,5,Hatchback,2007,18,Đã sử dụng,Xăng,250000,Số sàn,42000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2010,15,Đã sử dụng,Xăng,120000,Tự động,186000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Thái Lan,5,Sedan,2021,4,Đã sử dụng,Xăng,70000,Tự động,845000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Đang cập nhật,2017,8,Đã sử dụng,Xăng,90000,Tự động,270000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,970000,Tự động,950000000,Huyện Anh Sơn,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Fadil,Đang cập nhật,5,Hatchback,2020,5,Đã sử dụng,Xăng,66000,Tự động,288000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,City,Đang cập nhật,5,Đang cập nhật,2017,8,Đã sử dụng,Xăng,80000,Tự động,335000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2020,5,Đã sử dụng,Xăng,20000,Tự động,495000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Nước khác,7,SUV / Cross over,2017,8,Đã sử dụng,Dầu,66000,Số sàn,690000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Laser,Việt Nam,5,Sedan,2003,22,Đã sử dụng,Xăng,300000,Tự động,72000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,55000,Tự động,585000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Cerato,Đang cập nhật,5,Sedan,2009,16,Đã sử dụng,Xăng,10000,Tự động,235000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2016,9,Đã sử dụng,Xăng,132000,Tự động,540000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2025,0,Đã sử dụng,Dầu,5900,Tự động,1238000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Pajero,Thái Lan,7,SUV / Cross over,2011,14,Đã sử dụng,Xăng,145000,Tự động,328000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Fiesta,Việt Nam,5,Hatchback,2018,7,Đã sử dụng,Xăng,90000,Tự động,310000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Việt Nam,5,Đang cập nhật,2014,11,Đã sử dụng,Xăng,12900,Tự động,385000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,V,Nước khác,7,Đang cập nhật,2016,9,Đã sử dụng,Xăng,26000,Tự động,1279000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Aveo,Đang cập nhật,5,Đang cập nhật,2011,14,Đã sử dụng,Xăng,140,Số sàn,115000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Carnival,Việt Nam,7,Minivan (MPV),2009,16,Mới,Xăng,0,Tự động,142000000,Vũng Tàu,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Cerato,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,100000,Số sàn,295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,3,Đức,5,Sedan,2010,15,Đã sử dụng,Xăng,888888,Tự động,235000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Việt Nam,7,SUV / Cross over,2012,13,Đã sử dụng,Dầu,167000,Tự động,335000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Elantra,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,115010,Tự động,380000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Transit,Việt Nam,16,Van,2025,0,Mới,Dầu,0,Số sàn,999000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,SUV / Cross over,2023,2,Đã sử dụng,Dầu,40000,Tự động,1215000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xforce,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,1,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Đang cập nhật,2010,15,Đã sử dụng,Xăng,0,Tự động,160000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Audi,A6,Đức,5,Sedan,2001,24,Đã sử dụng,Xăng,120000,Tự động,129000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2017,8,Đã sử dụng,Dầu,123456,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Avante,Hàn Quốc,5,Sedan,2011,14,Đã sử dụng,Xăng,99999,Tự động,270000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Territory,Việt Nam,5,SUV / Cross over,2025,0,Đã sử dụng,Xăng,2000,Tự động,865000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Fiesta,Việt Nam,5,Hatchback,2012,13,Đã sử dụng,Xăng,38000,Tự động,315000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Nhật Bản,5,Hatchback,1992,33,Đã sử dụng,Xăng,200000,Số sàn,78000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Attrage,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,123456,Số sàn,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Đang cập nhật,5,Sedan,2017,8,Đã sử dụng,Xăng,86549,Tự động,525000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,99999,Tự động,335000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Santa,Việt Nam,7,Đang cập nhật,2017,8,Đã sử dụng,Xăng,81000,Tự động,560000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,CR,Việt Nam,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,15000,Tự động,1055000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xforce,Đang cập nhật,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,15000,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Đang cập nhật,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,12456,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Jeep,A2,Mỹ,4,Đang cập nhật,1975,50,Đã sử dụng,Xăng,100000,Số sàn,370000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Starex,Hàn Quốc,6,Đang cập nhật,2004,21,Đã sử dụng,Dầu,200000,Tự động,75000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,Mazda,Việt Nam,5,Sedan,2016,9,Mới,Đang cập nhật,0,Tự động,375000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,1116,Nước khác,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,18000,Tự động,595000000,Cần Thơ,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Zace,Việt Nam,8,SUV / Cross over,2004,21,Đã sử dụng,Xăng,73000,Số sàn,195000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sportage,Việt Nam,5,SUV / Cross over,2023,2,Mới,Xăng,0,Tự động,919000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,20000,Tự động,338000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Mỹ,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,1299000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,90000,Số sàn,295000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Isuzu,Hi,Việt Nam,8,SUV / Cross over,2004,21,Đã sử dụng,Dầu,99999,Tự động,135000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,60000,Tự động,485000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,5,Đức,5,Sedan,2013,12,Đã sử dụng,Xăng,130000,Tự động,579000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Territory,Việt Nam,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,13000,Tự động,819000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sportage,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Dầu,40000,Tự động,959000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Việt Nam,5,SUV / Cross over,2020,5,Đã sử dụng,Dầu,108000,Tự động,865000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Đang cập nhật,8,Minivan (MPV),2020,5,Đã sử dụng,Xăng,123455,Tự động,475000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Việt Nam,7,SUV / Cross over,2006,19,Đã sử dụng,Xăng,300000,Số sàn,170000000,Huyện Kim Động,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2018,7,Đã sử dụng,Dầu,78000,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Wigo,Nước khác,5,Hatchback,2021,4,Đã sử dụng,Xăng,48800,Tự động,350000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Đang cập nhật,5,Sedan,2017,8,Đã sử dụng,Xăng,70000,Tự động,408000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,6,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,35000,Tự động,699000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Đang cập nhật,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,42000,Tự động,715000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF6,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,666000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Mỹ,5,Sedan,1997,28,Đã sử dụng,Xăng,280000,Số sàn,50000000,Huyện Kim Động,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,9600,Tự động,608000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Morning,Đang cập nhật,5,Hatchback,2018,7,Đã sử dụng,Xăng,1,Tự động,249000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Elantra,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,48000,Tự động,470000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Morning,Đang cập nhật,5,Đang cập nhật,2017,8,Đã sử dụng,Xăng,1,Tự động,249000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Đang cập nhật,2024,1,Đã sử dụng,Dầu,7000,Tự động,1220000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Đang cập nhật,5,Đang cập nhật,2016,9,Đã sử dụng,Dầu,93000,Tự động,359000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Việt Nam,5,Sedan,2010,15,Đã sử dụng,Xăng,86000,Đang cập nhật,310000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,70000,Tự động,769000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,90000,Tự động,320000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+MINI,Cooper,Nước khác,4,Coupe (2 cửa),2015,10,Đã sử dụng,Xăng,54200,Đang cập nhật,850000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Đang cập nhật,8,Minivan (MPV),2008,17,Đã sử dụng,Xăng,155000,Số sàn,180000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Veloz,Việt Nam,7,Minivan (MPV),2023,2,Đã sử dụng,Xăng,71000,Tự động,585000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Ford,Escape,Đang cập nhật,5,Đang cập nhật,2010,15,Đã sử dụng,Xăng,17000,Tự động,228000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Đang cập nhật,7,SUV / Cross over,2012,13,Đã sử dụng,Dầu,140000,Tự động,368000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,7,Minivan (MPV),2014,11,Đã sử dụng,Xăng,12000,Số sàn,258000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Tourneo,Đang cập nhật,7,Minivan (MPV),2019,6,Đã sử dụng,Xăng,54000,Tự động,715000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Peugeot,5008,Đang cập nhật,7,Minivan (MPV),2018,7,Đã sử dụng,Xăng,49000,Tự động,650000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Đang cập nhật,8,Minivan (MPV),2017,8,Đã sử dụng,Xăng,122733,Tự động,500000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2025,0,Đã sử dụng,Dầu,116000,Số sàn,22222222,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,4,Đang cập nhật,2025,0,Đã sử dụng,Điện,8,Tự động,287000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Lexus,LX,Đang cập nhật,8,SUV / Cross over,2019,6,Đã sử dụng,Xăng,123456,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Hatchback,2019,6,Đã sử dụng,Xăng,37000,Đang cập nhật,289000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GLC,Đang cập nhật,5,SUV / Cross over,2017,8,Đã sử dụng,Xăng,123456,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nhật Bản,7,Minivan (MPV),2023,2,Đã sử dụng,Xăng,26600,Tự động,589000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Việt Nam,5,Sedan,2024,1,Đã sử dụng,Xăng,41000,Tự động,416000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Hàn Quốc,4,Hatchback,2019,6,Đã sử dụng,Xăng,77000,Bán tự động,275000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Prado,Đang cập nhật,5,Đang cập nhật,2019,6,Đã sử dụng,Xăng,80000,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+MG,MG5,Thái Lan,5,Sedan,2025,0,Mới,Xăng,0,Đang cập nhật,390000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Transit,Việt Nam,16,Van,2014,11,Đã sử dụng,Dầu,260000,Số sàn,290000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Volkswagen,Teramont,Đang cập nhật,5,Đang cập nhật,2022,3,Đã sử dụng,Xăng,123456,Tự động,123456789,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,35000,Tự động,409000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Cruze,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,65000,Số sàn,245000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,Đang cập nhật,2019,6,Đã sử dụng,Dầu,76000,Tự động,835000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Mirage,Nước khác,5,Hatchback,2018,7,Đã sử dụng,Xăng,0,Số sàn,185000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Civic,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,123456,Tự động,240000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF6,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,661000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Đang cập nhật,5,Đang cập nhật,2018,7,Đã sử dụng,Xăng,43000,Tự động,620000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Đang cập nhật,5,Sedan,2014,11,Đã sử dụng,Xăng,109183,Tự động,460000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,507000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Nhật Bản,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,13000,Tự động,828000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,6,Đang cập nhật,5,Sedan,2004,21,Đã sử dụng,Xăng,200000,Số sàn,95000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,100000,Tự động,210000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Ford,Territory,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,34000,Tự động,820000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Carens,Nước khác,7,Minivan (MPV),2010,15,Đã sử dụng,Xăng,0,Tự động,205000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2017,8,Đã sử dụng,Xăng,139000,Số sàn,395000000,Thành Phố Tuy Hòa,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,707000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,626,Nhật Bản,5,Đang cập nhật,2002,23,Đã sử dụng,Xăng,15500,Số sàn,69000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Volkswagen,Tiguan,Đang cập nhật,5,Đang cập nhật,2023,2,Mới,Xăng,0,Tự động,795000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2013,12,Đã sử dụng,Xăng,96000,Tự động,290000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GLC,Đang cập nhật,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,80000,Tự động,820000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,APV,Việt Nam,5,Đang cập nhật,2019,6,Đã sử dụng,Xăng,85000,Số sàn,160000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Fadil,Đang cập nhật,5,Hatchback,2021,4,Đã sử dụng,Xăng,50002,Đang cập nhật,340000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2020,5,Đã sử dụng,Dầu,68000,Tự động,509000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Explorer,Mỹ,8,SUV / Cross over,2017,8,Đã sử dụng,Xăng,81000,Tự động,920000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Carnival,Việt Nam,7,Van,2023,2,Đã sử dụng,Dầu,34000,Tự động,1325000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Đang cập nhật,5,SUV / Cross over,2025,0,Đã sử dụng,Động cơ khác,400,Tự động,999000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,115400,Tự động,820000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,70000,Tự động,555000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Đang cập nhật,5,Đang cập nhật,2023,2,Đã sử dụng,Xăng,50000,Đang cập nhật,588000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF6,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,661000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+LandRover,Range,Đang cập nhật,5,Đang cập nhật,2009,16,Đã sử dụng,Xăng,150000,Tự động,750000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Đang cập nhật,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,150000,Tự động,599000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mazda,2,Thái Lan,5,Sedan,2024,1,Đã sử dụng,Xăng,25000,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,S,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,90000,Tự động,1150000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2014,11,Đã sử dụng,Dầu,88000,Tự động,355000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Thành Phố Trà Vinh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,5,Minivan (MPV),2020,5,Đã sử dụng,Xăng,20000,Tự động,495000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Porsche,Panamera,Đang cập nhật,5,Đang cập nhật,2010,15,Đã sử dụng,Xăng,84000,Tự động,899000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,47000,Tự động,510000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Đang cập nhật,7,SUV / Cross over,2022,3,Đã sử dụng,Dầu,61000,Tự động,995000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Camry,Việt Nam,5,Sedan,2013,12,Đã sử dụng,Xăng,172000,Tự động,415000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,88000,Tự động,685000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Morning,Đang cập nhật,5,Hatchback,2020,5,Đã sử dụng,Xăng,19000,Tự động,269000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,69000,Tự động,779000000,Hải Phòng,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Elantra,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,82000,Tự động,429000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Wigo,Đang cập nhật,5,Hatchback,2018,7,Đã sử dụng,Xăng,60000,Tự động,269000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Outlander,Việt Nam,7,SUV / Cross over,2020,5,Đã sử dụng,Xăng,72000,Đang cập nhật,609000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Đang cập nhật,5,Đang cập nhật,2018,7,Đã sử dụng,Xăng,151028,Số sàn,190000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Outlander,Việt Nam,7,SUV / Cross over,2019,6,Đã sử dụng,Xăng,109000,Tự động,579000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Đang cập nhật,7,Minivan (MPV),2014,11,Đã sử dụng,Xăng,199999,Số sàn,279000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Carnival,Nước khác,7,Van,2022,3,Đã sử dụng,Dầu,40000,Tự động,1168000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Volkswagen,Scirocco,Đức,4,Coupe (2 cửa),2010,15,Đã sử dụng,Xăng,70000,Tự động,290000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Transit,Việt Nam,16,Minivan (MPV),2019,6,Đã sử dụng,Dầu,80000,Số sàn,465000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2006,19,Đã sử dụng,Xăng,100000,Số sàn,95000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,830000,Tự động,779000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2023,2,Đã sử dụng,Xăng,37000,Tự động,599000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2017,8,Đã sử dụng,Dầu,88000,Tự động,605000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Santa,Đang cập nhật,5,Đang cập nhật,2015,10,Đã sử dụng,Dầu,124000,Tự động,570000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Nước khác,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,67000,Tự động,690000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Nước khác,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,7000,Tự động,639000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Santa,Đang cập nhật,7,SUV / Cross over,2023,2,Đã sử dụng,Xăng,420000,Tự động,1069000000,Hải Phòng,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,5,Minivan (MPV),2019,6,Đã sử dụng,Xăng,145000,Số sàn,400000000,Huyện Thanh Miện,> 1 tấn,> 2 tấn,Ưu tiên
+Peugeot,3008,Nước khác,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,2000,Tự động,715000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Daewoo,Lacetti,Hàn Quốc,5,Sedan,2009,16,Đã sử dụng,Xăng,156789,Số sàn,179000000,Cần Thơ,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2025,0,Đã sử dụng,Điện,500,Tự động,490000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Picanto,Việt Nam,5,Hatchback,2013,12,Đã sử dụng,Xăng,88000,Tự động,215500000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Mỹ,5,Pick-up (bán tải),2014,11,Đã sử dụng,Dầu,115000,Tự động,335000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2025,0,Đã sử dụng,Dầu,5800,Tự động,1238000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Đang cập nhật,7,SUV / Cross over,2023,2,Đã sử dụng,Dầu,15000,Tự động,1133000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF3,Việt Nam,4,SUV / Cross over,2025,0,Đã sử dụng,Điện,1000,Tự động,275000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Nước khác,5,Pick-up (bán tải),2025,0,Đã sử dụng,Dầu,5000,Tự động,685000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,49000,Tự động,328000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Tourneo,Đang cập nhật,7,Minivan (MPV),2019,6,Đã sử dụng,Xăng,61000,Tự động,610000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+MG,HS,Thái Lan,5,SUV / Cross over,2024,1,Mới,Xăng,0,Đang cập nhật,605000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Avanza,Đang cập nhật,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,62000,Tự động,505000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Tourneo,Đang cập nhật,5,Đang cập nhật,2021,4,Đã sử dụng,Xăng,81000,Số sàn,775000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+LandRover,Range,Nước khác,5,SUV / Cross over,2012,13,Đã sử dụng,Xăng,51000,Tự động,490000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Spark,Việt Nam,5,Sedan,2016,9,Đã sử dụng,Xăng,80000,Số sàn,14000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Đang cập nhật,7,SUV / Cross over,2024,1,Đã sử dụng,Dầu,25000,Tự động,1265000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Nước khác,7,SUV / Cross over,2021,4,Đã sử dụng,Dầu,22000,Tự động,949000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Việt Nam,8,SUV / Cross over,2021,4,Đã sử dụng,Xăng,120000,Số sàn,530000000,Đà Nẵng,> 1 tấn,> 2 tấn,Bình thường
+Honda,Civic,Đang cập nhật,5,Sedan,2018,7,Đã sử dụng,Xăng,110000,Tự động,485000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2010,15,Đã sử dụng,Xăng,89000,Tự động,108000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF8,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,978000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,E,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,60000,Tự động,1250000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2025,0,Đã sử dụng,Dầu,5000,Tự động,1238000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,HR,Đang cập nhật,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,82000,Tự động,440000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,50000,Đang cập nhật,745000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Peugeot,408,Việt Nam,5,Sedan,2014,11,Đã sử dụng,Xăng,85000,Tự động,235000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Mỹ,4,Sedan,2010,15,Đã sử dụng,Xăng,126000,Tự động,444990000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Thành Phố Cao Lãnh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sportage,Đang cập nhật,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,28000,Tự động,798000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,HR,Thái Lan,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,50000,Tự động,535000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Eon,Nước khác,5,Hatchback,2012,13,Đã sử dụng,Xăng,1,Số sàn,116000000,Huyện Di Linh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Raize,Đang cập nhật,5,Đang cập nhật,2023,2,Đã sử dụng,Xăng,33000,Tự động,475000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,SUV / Cross over,2023,2,Đã sử dụng,Dầu,50000,Tự động,1350000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Peugeot,5008,Việt Nam,7,Minivan (MPV),2018,7,Đã sử dụng,Xăng,88000,Tự động,635000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,Sprinter,Việt Nam,2,Van,2005,20,Đã sử dụng,Dầu,160000,Số sàn,112000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Aveo,Nước khác,5,Sedan,2011,14,Đã sử dụng,Xăng,1,Tự động,119000000,Huyện Di Linh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Elantra,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,20000,Tự động,520000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF3,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,287000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Ấn Độ,5,Sedan,2016,9,Đã sử dụng,Xăng,13000,Số sàn,250000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Santa,Đang cập nhật,7,SUV / Cross over,2021,4,Đã sử dụng,Xăng,70000,Tự động,795000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,Civic,Việt Nam,5,Sedan,2007,18,Đã sử dụng,Xăng,128000,Tự động,219000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Hatchback,2014,11,Đã sử dụng,Xăng,92000,Số sàn,138000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GLC,Việt Nam,5,SUV / Cross over,2018,7,Đã sử dụng,Xăng,39000,Tự động,1088000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Huyện Trảng Bàng,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,485000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Wigo,Nước khác,5,Hatchback,2020,5,Đã sử dụng,Xăng,120000,Số sàn,205000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2023,2,Đã sử dụng,Xăng,7000,Tự động,1050000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,2,Thái Lan,5,Sedan,2020,5,Đã sử dụng,Xăng,88000,Tự động,338000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Đang cập nhật,5,Sedan,2017,8,Đã sử dụng,Xăng,1468,Tự động,435000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2017,8,Đã sử dụng,Xăng,150000,Tự động,640000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Transit,Việt Nam,6,Đang cập nhật,2010,15,Đã sử dụng,Dầu,600000,Số sàn,180000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,20000,Tự động,715000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,35000,Đang cập nhật,409000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Limo,Việt Nam,7,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,719000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,EcoSport,Việt Nam,5,SUV / Cross over,2020,5,Đã sử dụng,Xăng,67000,Tự động,450000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Ray,Đang cập nhật,5,Đang cập nhật,2012,13,Đã sử dụng,Xăng,63000,Tự động,430000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Wigo,Nước khác,5,Hatchback,2019,6,Đã sử dụng,Xăng,59000,Tự động,279000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Hiace,Việt Nam,6,Minivan (MPV),2011,14,Đã sử dụng,Xăng,100000,Số sàn,280000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2017,8,Đã sử dụng,Xăng,90000,Số sàn,168000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,E,Đức,5,Đang cập nhật,2009,16,Đã sử dụng,Xăng,1,Số sàn,6000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Đang cập nhật,5,Sedan,2016,9,Đã sử dụng,Xăng,76000,Tự động,699000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GLA,Đức,5,SUV / Cross over,2015,10,Mới,Xăng,0,Bán tự động,688000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,12345,Tự động,330000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Accord,Đang cập nhật,5,Sedan,2022,3,Đã sử dụng,Xăng,1,Đang cập nhật,930000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Camry,Việt Nam,5,Sedan,2003,22,Đã sử dụng,Xăng,205000,Tự động,145000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Thái Lan,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,65000,Tự động,730000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sedona,Đang cập nhật,7,Minivan (MPV),2021,4,Đã sử dụng,Dầu,97000,Tự động,800000000,Huyện Hàm Thuận Nam,> 1 tấn,> 2 tấn,Bình thường
+Honda,Civic,Đang cập nhật,2,Sedan,2022,3,Đã sử dụng,Xăng,1,Tự động,790000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+BMW,5,Đức,5,Sedan,2017,8,Đã sử dụng,Xăng,88000,Tự động,980000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Kia,K3,Việt Nam,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,5000,Tự động,555000000,Thành Phố Thái Nguyên,> 1 tấn,> 2 tấn,Bình thường
+MG,MGZS,Thái Lan,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,415000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Cruze,Đang cập nhật,5,Sedan,2017,8,Đã sử dụng,Xăng,130000,Số sàn,255000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,HR,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,750,Tự động,660000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,Civic,Đang cập nhật,2,Sedan,2022,3,Đã sử dụng,Xăng,1,Tự động,790000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Đang cập nhật,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,26000,Tự động,722000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Camry,Thái Lan,5,Sedan,2022,3,Đã sử dụng,Xăng,15000,Tự động,1290000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Đồng Nai,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,SUV / Cross over,2024,1,Đã sử dụng,Điện,80000,Tự động,439000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Civic,Đang cập nhật,2,Sedan,2022,3,Đã sử dụng,Xăng,1,Tự động,790000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Đang cập nhật,5,SUV / Cross over,2025,0,Đã sử dụng,Xăng,4715,Tự động,670000000,Thanh Hóa,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,33000,Tự động,505000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Acura,MDX,Mỹ,7,Đang cập nhật,2008,17,Đã sử dụng,Xăng,10000,Tự động,350000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Đang cập nhật,5,Minivan (MPV),2019,6,Đã sử dụng,Xăng,12345,Số sàn,300000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Wigo,Nước khác,5,Hatchback,2019,6,Đã sử dụng,Xăng,59000,Tự động,279000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2016,9,Đã sử dụng,Xăng,100000,Tự động,500000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2016,9,Đã sử dụng,Dầu,90000,Tự động,375000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Thành Phố Vĩnh Long,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Nước khác,7,SUV / Cross over,2016,9,Đã sử dụng,Xăng,132350,Tự động,510000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,GL450,Đang cập nhật,5,Đang cập nhật,2010,15,Đã sử dụng,Xăng,1,Đang cập nhật,420000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Đang cập nhật,5,Hatchback,2019,6,Đã sử dụng,Xăng,12345,Tự động,200000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Carens,Việt Nam,7,Minivan (MPV),2012,13,Đã sử dụng,Xăng,190000,Tự động,240000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Spark,Đang cập nhật,5,Hatchback,2010,15,Đã sử dụng,Xăng,120899,Số sàn,83000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Đang cập nhật,5,Hatchback,2016,9,Đã sử dụng,Xăng,85000,Số sàn,148500000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sedona,Việt Nam,7,Minivan (MPV),2020,5,Đã sử dụng,Xăng,69000,Tự động,736000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Focus,Việt Nam,5,Hatchback,2018,7,Đã sử dụng,Xăng,90000,Tự động,395000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Thành Phố Mỹ Tho,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,60000,Số sàn,450000000,Đà Nẵng,> 1 tấn,> 2 tấn,Bình thường
+Aston Martin,DB7,Việt Nam,2,Minivan (MPV),2014,11,Đã sử dụng,Xăng,50000,Số sàn,65000000,Vũng Tàu,> 1 tấn,> 2 tấn,Bình thường
+Suzuki,Vitara,Nước khác,5,SUV / Cross over,2015,10,Đã sử dụng,Xăng,82000,Tự động,350000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Veloz Cross,Nước khác,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,43269,Tự động,570000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Escape,Việt Nam,5,SUV / Cross over,2004,21,Đã sử dụng,Xăng,245000,Tự động,139000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,K3,Đang cập nhật,5,Sedan,2014,11,Đã sử dụng,Xăng,125000,Tự động,340000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,2,Thái Lan,5,Hatchback,2024,1,Đã sử dụng,Xăng,25000,Tự động,465000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Việt Nam,7,Minivan (MPV),2024,1,Mới,Xăng,0,Số sàn,485000000,Thành Phố Bến Tre,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Sequoia,Mỹ,8,SUV / Cross over,2009,16,Đã sử dụng,Xăng,97800,Tự động,590000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2024,1,Đã sử dụng,Dầu,15000,Tự động,895000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Sedan,2023,2,Đã sử dụng,Xăng,129999,Đang cập nhật,399000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,2,Thái Lan,5,Hatchback,2024,1,Đã sử dụng,Xăng,25000,Tự động,465000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Mustang,Mỹ,4,Coupe (2 cửa),2015,10,Đã sử dụng,Xăng,51000,Tự động,1079000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Wigo,Việt Nam,5,Hatchback,2021,4,Đã sử dụng,Xăng,44557,Tự động,350000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2008,17,Đã sử dụng,Xăng,226985,Tự động,255000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,63000,Tự động,425000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Lux,Đang cập nhật,7,SUV / Cross over,2021,4,Đã sử dụng,Xăng,68000,Tự động,730000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Suzuki,Swift,Đang cập nhật,5,Hatchback,2020,5,Đã sử dụng,Xăng,50000,Tự động,448000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,76000,Tự động,530000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Wigo,Thái Lan,5,Hatchback,2020,5,Đã sử dụng,Xăng,44883,Tự động,345000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,E,Đang cập nhật,5,Sedan,2011,14,Đã sử dụng,Xăng,120000,Tự động,370000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Hiace,Nhật Bản,16,Đang cập nhật,2015,10,Đã sử dụng,Xăng,180000,Số sàn,450000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Focus,Đang cập nhật,5,Đang cập nhật,2012,13,Đã sử dụng,Xăng,100000,Tự động,210000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,60000,Tự động,660000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Luxgen,U7,Đài Loan,8,SUV / Cross over,2011,14,Mới,Xăng,0,Tự động,205000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Đang cập nhật,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,41000,Đang cập nhật,685000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Focus,Đang cập nhật,5,Hatchback,2011,14,Đã sử dụng,Xăng,90000,Tự động,205000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,5,Đang cập nhật,2017,8,Đã sử dụng,Xăng,860000,Tự động,625000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,12345,Đang cập nhật,330000000,Huế,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Zace,Việt Nam,8,SUV / Cross over,2001,24,Đã sử dụng,Xăng,111111,Số sàn,79000000,Huyện Dương Minh Châu,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,4,SUV / Cross over,2025,0,Đã sử dụng,Điện,0,Tự động,285000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Đang cập nhật,5,SUV / Cross over,2017,8,Đã sử dụng,Xăng,80000,Tự động,365000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,7,Minivan (MPV),2018,7,Đã sử dụng,Xăng,119000,Tự động,395000000,Thành Phố Vĩnh Long,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,City,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,500000,Tự động,410000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Veloz Cross,Đang cập nhật,9,Minivan (MPV),2022,3,Đã sử dụng,Xăng,43791,Tự động,530000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Hatchback,2021,4,Đã sử dụng,Xăng,34000,Tự động,529000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Lancer,Đang cập nhật,5,Sedan,2000,25,Đã sử dụng,Xăng,100000,Số sàn,66000000,Quảng Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF6,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,661440000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,Hatchback,2025,0,Mới,Điện,0,Tự động,495840000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Soluto,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Đang cập nhật,81000,Số sàn,235000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Laser,Đang cập nhật,5,Sedan,2004,21,Đã sử dụng,Xăng,123456,Số sàn,100000000,Quảng Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Đang cập nhật,7,SUV / Cross over,2008,17,Đã sử dụng,Dầu,123458,Tự động,176000000,Quảng Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2011,14,Đã sử dụng,Đang cập nhật,81000,Số sàn,200000000,Huế,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,41000,Tự động,940000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Fadil,Đang cập nhật,5,Hatchback,2019,6,Đã sử dụng,Xăng,48000,Tự động,279000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Spark,Đang cập nhật,2,Hatchback,2016,9,Đã sử dụng,Xăng,123456,Số sàn,109000000,Quảng Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2006,19,Đã sử dụng,Xăng,123456,Số sàn,118000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Mondeo,Mỹ,5,Sedan,2005,20,Đã sử dụng,Xăng,199999,Tự động,89000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF5,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Điện,7999,Tự động,569000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Đang cập nhật,5,Đang cập nhật,2011,14,Đã sử dụng,Dầu,120000,Tự động,345000000,Quảng Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Elantra,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,26000,Tự động,510000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Đang cập nhật,5,Đang cập nhật,2017,8,Đã sử dụng,Xăng,12345,Tự động,279000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,Ciaz,Thái Lan,5,Sedan,2019,6,Đã sử dụng,Xăng,72000,Tự động,345000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,79000,Số sàn,315000000,Huyện Bắc Trà My,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2016,9,Đã sử dụng,Dầu,123456,Số sàn,539000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2020,5,Đã sử dụng,Đang cập nhật,75000,Tự động,535000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Forte,Đang cập nhật,5,Đang cập nhật,2016,9,Đã sử dụng,Xăng,12345,Tự động,219000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Đang cập nhật,7,SUV / Cross over,2023,2,Đã sử dụng,Dầu,0,Tự động,1338000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Đang cập nhật,7,SUV / Cross over,2017,8,Đã sử dụng,Dầu,99000,Tự động,566000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Soluto,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,71900,Số sàn,268000000,Huyện Hòa Thành,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,51000,Tự động,479000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,S,Đức,5,Sedan,2003,22,Đã sử dụng,Xăng,185080,Tự động,145000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Cerato,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,59000,Tự động,439000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2024,1,Mới,Xăng,0,Tự động,509000000,Bắc Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,Accord,Đang cập nhật,5,Sedan,1991,34,Đã sử dụng,Xăng,200000,Số sàn,40000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,EcoSport,Việt Nam,4,SUV / Cross over,2014,11,Đã sử dụng,Xăng,100000,Tự động,255000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Fadil,Đang cập nhật,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,34000,Tự động,325000000,Bắc Ninh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sorento,Việt Nam,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,61000,Tự động,598000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Yaris,Đang cập nhật,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,14000,Tự động,645000000,Bắc Ninh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2019,6,Đã sử dụng,Xăng,12345,Tự động,300000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Fadil,Việt Nam,5,Hatchback,2020,5,Đã sử dụng,Xăng,66000,Tự động,288000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Navara,Đang cập nhật,5,Pick-up (bán tải),2018,7,Mới,Dầu,0,Tự động,539000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Camry,Đang cập nhật,2,Sedan,2022,3,Đã sử dụng,Xăng,30000,Tự động,1150000000,Bắc Ninh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Đang cập nhật,5,Đang cập nhật,2024,1,Đã sử dụng,Xăng,24000,Tự động,745000000,Bắc Ninh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2023,2,Đã sử dụng,Dầu,36000,Tự động,630000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2023,2,Đã sử dụng,Xăng,11000,Tự động,458000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Citroen,DS3,Đang cập nhật,5,Đang cập nhật,2011,14,Đã sử dụng,Xăng,100000,Tự động,299000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Santa,Đang cập nhật,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,12345,Tự động,1089000000,Hải Phòng,> 1 tấn,> 2 tấn,Bình thường
+Ford,Tourneo,Đang cập nhật,7,Minivan (MPV),2019,6,Đã sử dụng,Xăng,0,Tự động,715000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Xpander,Nước khác,7,SUV / Cross over,2021,4,Đã sử dụng,Xăng,46000,Tự động,515000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2020,5,Đã sử dụng,Dầu,86,Số sàn,749000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Đang cập nhật,5,SUV / Cross over,2022,3,Đã sử dụng,Dầu,12345,Tự động,799000000,Hải Phòng,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Santa,Đang cập nhật,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,12345,Tự động,819000000,Hải Phòng,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Việt Nam,5,Hatchback,2019,6,Đã sử dụng,Xăng,81000,Số sàn,219000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Fadil,Việt Nam,5,Hatchback,2022,3,Đã sử dụng,Xăng,28000,Tự động,330000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2025,0,Đã sử dụng,Xăng,163,Tự động,618000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Đang cập nhật,5,Pick-up (bán tải),2017,8,Đã sử dụng,Dầu,123456,Tự động,539000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Zace,Việt Nam,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,4900,Tự động,600000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,56000,Đang cập nhật,768000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Lexus,RX,Mỹ,5,SUV / Cross over,2011,14,Đã sử dụng,Xăng,61000,Tự động,790000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Đang cập nhật,5,Sedan,2017,8,Đã sử dụng,Xăng,1234,Số sàn,250000000,Đà Nẵng,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,99000,Tự động,399000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,2,Thái Lan,5,Sedan,2024,1,Đã sử dụng,Xăng,26000,Tự động,465000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Việt Nam,7,SUV / Cross over,2011,14,Đã sử dụng,Xăng,120000,Tự động,305000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Attrage,Đang cập nhật,5,Sedan,2022,3,Mới,Xăng,0,Số sàn,285000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Stargazer,Nước khác,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,32000,Tự động,492000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,86,Tự động,267000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Đang cập nhật,5,Hatchback,2018,7,Đã sử dụng,Xăng,76000,Tự động,445000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Đang cập nhật,8,Minivan (MPV),2018,7,Đã sử dụng,Xăng,80,Tự động,545000000,Cần Thơ,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,SUV / Cross over,2021,4,Đã sử dụng,Dầu,21000,Tự động,949000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2021,4,Đã sử dụng,Dầu,85000,Tự động,1100000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Honda,Accord,Nhật Bản,5,Sedan,2017,8,Đã sử dụng,Xăng,120000,Tự động,515000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,65000,Tự động,559000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Việt Nam,5,Sedan,2014,11,Đã sử dụng,Xăng,120000,Tự động,425000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Nhật Bản,7,SUV / Cross over,2018,7,Đã sử dụng,Xăng,140000,Tự động,699000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF3,Việt Nam,4,Hatchback,2025,0,Đã sử dụng,Xăng,550,Tự động,320000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Venza,Mỹ,5,SUV / Cross over,2009,16,Đã sử dụng,Xăng,120000,Tự động,375000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF3,Việt Nam,4,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,281000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Thái Lan,7,SUV / Cross over,2023,2,Đã sử dụng,Dầu,15000,Tự động,1133000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Honda,Civic,Thái Lan,5,Đang cập nhật,2016,9,Đã sử dụng,Xăng,88000,Tự động,438000000,Đồng Nai,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF8,Việt Nam,5,SUV / Cross over,2024,1,Đã sử dụng,Điện,32000,Tự động,845000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VFe34,Đang cập nhật,5,Đang cập nhật,2022,3,Đã sử dụng,Điện,37000,Tự động,486000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF9,Việt Nam,6,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,1025000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Fiesta,Mỹ,5,Hatchback,2014,11,Đã sử dụng,Xăng,8,Tự động,199000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2014,11,Đã sử dụng,Xăng,125000,Tự động,220000000,Thành Phố Cà Mau,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF9,Việt Nam,7,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,1335000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+MG,G50,Việt Nam,8,Đang cập nhật,2025,0,Mới,Xăng,0,Tự động,500000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,CX,Việt Nam,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,26000,Tự động,722000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Raize,Đang cập nhật,5,Minivan (MPV),2022,3,Đã sử dụng,Xăng,13000,Tự động,489000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Chevrolet,Spark,Việt Nam,5,Đang cập nhật,2016,9,Đã sử dụng,Xăng,115000,Số sàn,165000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF6,Việt Nam,5,SUV / Cross over,2025,0,Mới,Điện,0,Tự động,75000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2021,4,Đã sử dụng,Xăng,58000,Tự động,346000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,Ertiga,Nhật Bản,7,Minivan (MPV),2022,3,Đã sử dụng,Xăng,71000,Tự động,455000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Việt Nam,7,SUV / Cross over,2015,10,Đã sử dụng,Dầu,122000,Tự động,489000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,45000,Tự động,590000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,15000,Tự động,1120000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Chevrolet,Captiva,Việt Nam,7,SUV / Cross over,2015,10,Đã sử dụng,Xăng,67000,Tự động,365000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,XL,Nước khác,7,SUV / Cross over,2022,3,Đã sử dụng,Xăng,56000,Tự động,468000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Prado,Đang cập nhật,7,SUV / Cross over,2017,8,Đã sử dụng,Xăng,86000,Tự động,1199000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,73200,Tự động,388000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Đang cập nhật,5,Sedan,2022,3,Đã sử dụng,Xăng,28000,Tự động,460000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Kona,Việt Nam,5,SUV / Cross over,2020,5,Đã sử dụng,Xăng,39000,Tự động,498000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Bình thường
+VinFast,VF5,Việt Nam,5,Hatchback,2025,0,Mới,Điện,0,Tự động,80000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Escape,Việt Nam,5,SUV / Cross over,2011,14,Đã sử dụng,Xăng,105000,Tự động,229000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Tucson,Việt Nam,2,SUV / Cross over,2022,3,Đã sử dụng,Xăng,17000,Tự động,779000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Pajero,Việt Nam,7,SUV / Cross over,2015,10,Đã sử dụng,Xăng,90000,Tự động,395000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Ấn Độ,5,Hatchback,2014,11,Đã sử dụng,Xăng,101000,Số sàn,121000000,Phường Bắc Lý,> 1 tấn,> 2 tấn,Ưu tiên
+Suzuki,XL,Nước khác,7,Minivan (MPV),2022,3,Đã sử dụng,Xăng,62000,Tự động,450000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Elantra,Đang cập nhật,5,Sedan,2018,7,Đã sử dụng,Xăng,52000,Tự động,445000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Yaris,Việt Nam,5,Đang cập nhật,2020,5,Đã sử dụng,Xăng,610000,Đang cập nhật,505000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Nhật Bản,5,SUV / Cross over,2016,9,Đã sử dụng,Xăng,128000,Tự động,475000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Nhật Bản,5,Sedan,1998,27,Đã sử dụng,Xăng,999999,Đang cập nhật,165000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Veloz,Đang cập nhật,7,SUV / Cross over,2023,2,Đã sử dụng,Xăng,11000,Tự động,595000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,22000,Tự động,449000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Việt Nam,5,Sedan,2009,16,Đã sử dụng,Xăng,130000,Tự động,255000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Soluto,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,28000,Số sàn,316000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Sunny,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,150000,Tự động,220000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2018,7,Đã sử dụng,Dầu,85000,Tự động,475000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Nước khác,5,Hatchback,2024,1,Đã sử dụng,Xăng,14000,Tự động,609000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,SUV,Việt Nam,7,SUV / Cross over,2021,4,Mới,Dầu,0,Số sàn,799000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mitsubishi,Triton,Thái Lan,5,Pick-up (bán tải),2023,2,Đã sử dụng,Dầu,10000,Tự động,575000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Honda,CR,Thái Lan,5,SUV / Cross over,2014,11,Đã sử dụng,Xăng,103000,Tự động,410000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,91000,Tự động,365000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,52000,Tự động,639000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mekong,Premio,Việt Nam,5,Van,2010,15,Đã sử dụng,Dầu,66000,Số sàn,145000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+GAC,GS8,Trung Quốc,7,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,1269000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Đang cập nhật,7,SUV / Cross over,2016,9,Đã sử dụng,Dầu,12000,Số sàn,725000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Raize,Đang cập nhật,5,Đang cập nhật,2023,2,Đã sử dụng,Xăng,15000,Tự động,495000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Grand,Việt Nam,5,Đang cập nhật,2022,3,Đã sử dụng,Xăng,82000,Số sàn,269000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Zace,Việt Nam,8,SUV / Cross over,2004,21,Đã sử dụng,Xăng,130,Số sàn,139000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2016,9,Đã sử dụng,Xăng,175,Số sàn,279000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Đang cập nhật,5,Sedan,2024,1,Đã sử dụng,Xăng,3600,Tự động,499000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Soluto,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,42000,Tự động,358000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2017,8,Đã sử dụng,Xăng,98000,Tự động,265000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Fortuner,Thái Lan,7,SUV / Cross over,2021,4,Đã sử dụng,Xăng,65000,Tự động,848000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2019,6,Mới,Dầu,0,Số sàn,502000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Xpander,Nước khác,9,Minivan (MPV),2022,3,Mới,Xăng,0,Tự động,45000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Nissan,Terrano,Nhật Bản,7,SUV / Cross over,2002,23,Đã sử dụng,Dầu,130000,Số sàn,170000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Prado,Đang cập nhật,7,SUV / Cross over,2015,10,Đã sử dụng,Xăng,160000,Tự động,920000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ssangyong,Stavic,Đang cập nhật,5,Đang cập nhật,2009,16,Đã sử dụng,Dầu,140000,Số sàn,100000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Camry,Nhật Bản,5,SUV / Cross over,2010,15,Đã sử dụng,Xăng,160000,Tự động,310000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Santa,Việt Nam,7,SUV / Cross over,2024,1,Đã sử dụng,Xăng,6500,Đang cập nhật,1120000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,82000,Số sàn,316000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,7,SUV / Cross over,2020,5,Đã sử dụng,Xăng,47000,Tự động,715000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+MG,MGZS,Thái Lan,5,SUV / Cross over,2024,1,Đã sử dụng,Xăng,10000,Tự động,495000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mazda,2,Thái Lan,5,Hatchback,2019,6,Đã sử dụng,Xăng,25000,Tự động,386000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2023,2,Đã sử dụng,Dầu,19000,Tự động,820000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Việt Nam,7,SUV / Cross over,2015,10,Đã sử dụng,Dầu,130000,Tự động,495000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2021,4,Đã sử dụng,Xăng,0,Tự động,1099000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Everest,Đang cập nhật,5,Đang cập nhật,2007,18,Đã sử dụng,Xăng,20000,Số sàn,135000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Việt Nam,5,Sedan,2018,7,Đã sử dụng,Xăng,50000,Tự động,362000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,Fadil,Việt Nam,5,Hatchback,2020,5,Đã sử dụng,Xăng,28000,Tự động,295000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Transit,Việt Nam,16,Van,2018,7,Đã sử dụng,Dầu,168000,Số sàn,415000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Audi,Q7,Đang cập nhật,7,SUV / Cross over,2011,14,Đã sử dụng,Xăng,83000,Tự động,339000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2007,18,Đã sử dụng,Xăng,138000,Số sàn,162000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2024,1,Mới,Xăng,0,Tự động,619000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Vios,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,56000,Tự động,379000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,S,Nước khác,4,Sedan,2015,10,Đã sử dụng,Xăng,30000,Tự động,1299000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Đang cập nhật,5,Sedan,2022,3,Đã sử dụng,Xăng,127000,Số sàn,320000000,Huyện Tiểu Cần,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Đang cập nhật,5,Hatchback,2014,11,Đã sử dụng,Xăng,1200,Số sàn,130000000,Thanh Hóa,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Đang cập nhật,5,Sedan,2014,11,Đã sử dụng,Xăng,50000,Tự động,426000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,1,Tự động,459000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2016,9,Đã sử dụng,Xăng,60000,Tự động,268000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+MG,MG5,Nước khác,5,Sedan,2023,2,Đã sử dụng,Xăng,31000,Số sàn,439000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2019,6,Đã sử dụng,Xăng,90000,Tự động,530000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Yaris Cross,Nhật Bản,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,617000000,Huế,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Camry,Mỹ,4,Sedan,2007,18,Đã sử dụng,Xăng,128000,Tự động,289000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Kona,Việt Nam,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,69000,Tự động,460000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Yaris,Thái Lan,5,Hatchback,2009,16,Đã sử dụng,Xăng,90000,Tự động,245000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Tourneo,Việt Nam,7,Đang cập nhật,2020,5,Đã sử dụng,Xăng,36000,Tự động,695000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2007,18,Đã sử dụng,Dầu,300000,Số sàn,170000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Ưu tiên
+BMW,X3,Việt Nam,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,850000,Tự động,999999999,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+VinFast,Lux,Việt Nam,5,Sedan,2022,3,Đã sử dụng,Xăng,20000,Tự động,560000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,41000,Tự động,980000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Everest,Thái Lan,7,SUV / Cross over,2020,5,Đã sử dụng,Dầu,76000,Tự động,860000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Cerato,Việt Nam,5,Sedan,2017,8,Đã sử dụng,Xăng,122000,Tự động,368000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Ưu tiên
+Hyundai,Accent,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,60000,Tự động,358000000,Huyện Ia Grai,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Raize,Nước khác,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,35000,Tự động,460000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mercedes Benz,C,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,51000,Tự động,1068000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Pajero,Thái Lan,7,SUV / Cross over,2019,6,Đã sử dụng,Dầu,98000,Số sàn,620000000,Thành Phố Buôn Ma Thuột,> 1 tấn,> 2 tấn,Bình thường
+Honda,City,Việt Nam,5,Sedan,2020,5,Đã sử dụng,Xăng,69000,Tự động,380000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Đang cập nhật,5,Sedan,2012,13,Đã sử dụng,Xăng,125000,Tự động,360000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2021,4,Đã sử dụng,Dầu,45000,Tự động,722000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Sedan,2015,10,Đã sử dụng,Xăng,99000,Tự động,345000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX,Việt Nam,5,SUV / Cross over,2023,2,Mới,Xăng,0,Tự động,765000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Hàn Quốc,5,Đang cập nhật,2011,14,Đã sử dụng,Xăng,134000,Tự động,290000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Việt Nam,5,Sedan,2019,6,Đã sử dụng,Xăng,72000,Tự động,429000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Sportage,Việt Nam,5,SUV / Cross over,2025,0,Mới,Xăng,0,Tự động,779000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Grand,Nước khác,5,Sedan,2020,5,Đã sử dụng,Xăng,120000,Số sàn,240000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+Honda,CR,Thái Lan,5,SUV / Cross over,2019,6,Đã sử dụng,Xăng,40000,Tự động,739000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,2,Đang cập nhật,5,Sedan,2020,5,Đã sử dụng,Xăng,56000,Tự động,405000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Việt Nam,5,Đang cập nhật,2025,0,Mới,Xăng,0,Số sàn,986000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Kia,Seltos,Việt Nam,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,25000,Tự động,598000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Bình thường
+Lexus,ES,Đang cập nhật,5,Sedan,2006,19,Đã sử dụng,Xăng,143868,Tự động,390000000,Hải Phòng,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,CX8,Đang cập nhật,5,SUV / Cross over,2021,4,Đã sử dụng,Xăng,66000,Tự động,785000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2022,3,Đã sử dụng,Dầu,50000,Tự động,975000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Đang cập nhật,2,SUV / Cross over,2022,3,Đã sử dụng,Xăng,53000,Tự động,845000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Kona,Việt Nam,5,SUV / Cross over,2020,5,Mới,Xăng,0,Tự động,475000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+BMW,3,Việt Nam,5,Sedan,2023,2,Đã sử dụng,Xăng,22500,Tự động,1330000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Đang cập nhật,2,SUV / Cross over,2022,3,Đã sử dụng,Xăng,30000,Tự động,845000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Corolla,Thái Lan,5,SUV / Cross over,2022,3,Đã sử dụng,Xăng,11000,Tự động,718000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Đang cập nhật,5,Sedan,2019,6,Đã sử dụng,Xăng,60000,Tự động,480000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Vios,Đang cập nhật,5,Sedan,2023,2,Đã sử dụng,Xăng,16000,Tự động,476000000,Bình Dương,> 1 tấn,> 2 tấn,Ưu tiên
+Kia,Morning,Việt Nam,5,Hatchback,2011,14,Đã sử dụng,Xăng,10200,Tự động,175000000,Huyện Hòa Thành,> 1 tấn,> 2 tấn,Ưu tiên
+Mitsubishi,Triton,Thái Lan,5,Pick-up (bán tải),2023,2,Đã sử dụng,Dầu,27000,Số sàn,592000000,Huyện Đức Trọng,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Đang cập nhật,2025,0,Mới,Xăng,0,Tự động,800000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,907000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Toyota,Innova,Việt Nam,8,Minivan (MPV),2018,7,Đã sử dụng,Xăng,160000,Số sàn,410000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+Toyota,Corolla,Thái Lan,5,Sedan,2024,1,Đã sử dụng,Xăng,13326,Tự động,795000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mazda,3,Việt Nam,5,Hatchback,2020,5,Mới,Xăng,0,Tự động,539000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Kia,Sorento,Việt Nam,7,SUV / Cross over,2016,9,Đã sử dụng,Dầu,110000,Tự động,515000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,1204000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Peugeot,408,Việt Nam,5,SUV / Cross over,2023,2,Đã sử dụng,Xăng,20000,Tự động,1029000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Mercedes Benz,R,Đức,8,Minivan (MPV),2011,14,Đã sử dụng,Xăng,82000,Tự động,480000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+MG,MG5,Trung Quốc,5,Sedan,2025,0,Mới,Xăng,0,Số sàn,315000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Ưu tiên
+VinFast,VF5,Việt Nam,5,Đang cập nhật,2025,0,Mới,Điện,0,Tự động,130000000,Cần Thơ,> 1 tấn,> 2 tấn,Ưu tiên
+Mazda,3,Đang cập nhật,5,Sedan,2021,4,Đã sử dụng,Xăng,24000,Tự động,539000000,Bình Dương,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Accent,Hàn Quốc,5,Đang cập nhật,2024,1,Mới,Xăng,0,Tự động,464000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,7,Mỹ,2,SUV / Cross over,2019,6,Đã sử dụng,Xăng,89000,Đang cập nhật,1020000000,Tp Hồ Chí Minh,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,864000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Hyundai,Tucson,Việt Nam,5,SUV / Cross over,2022,3,Mới,Xăng,0,Tự động,850000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Mazda,2,Thái Lan,5,Hatchback,2022,3,Đã sử dụng,Xăng,42000,Tự động,425000000,Hà Nội,> 1 tấn,> 2 tấn,Ưu tiên
+Ford,Ranger,Thái Lan,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,864000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
+Ford,Ranger,Việt Nam,5,Pick-up (bán tải),2025,0,Mới,Dầu,0,Tự động,864000000,Hà Nội,> 1 tấn,> 2 tấn,Bình thường
